@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uruk Capital Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Uruk Capital</h2>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Analytics</a>
+      <a href="#">Transactions</a>
+      <a href="#">Settings</a>
+    </nav>
+  </div>
+
+  <main class="content">
+    <header>
+      <h1>Dashboard</h1>
+      <span class="date" id="currentDate"></span>
+    </header>
+
+    <section class="metrics">
+      <div class="card">
+        <span class="label">Total AUM</span>
+        <span class="value">$12.4M</span>
+        <span class="change positive">+3.2%</span>
+      </div>
+      <div class="card">
+        <span class="label">Monthly Return</span>
+        <span class="value">+1.8%</span>
+        <span class="change positive">+0.4%</span>
+      </div>
+      <div class="card">
+        <span class="label">Active Positions</span>
+        <span class="value">24</span>
+        <span class="change neutral">0</span>
+      </div>
+      <div class="card">
+        <span class="label">Sharpe Ratio</span>
+        <span class="value">1.42</span>
+        <span class="change negative">-0.08</span>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Portfolio Performance</h3>
+        <canvas id="performanceChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Asset Allocation</h3>
+        <canvas id="allocationChart"></canvas>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h3>Recent Transactions</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Asset</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026-04-08</td>
+            <td>AAPL</td>
+            <td>Buy</td>
+            <td>$24,500</td>
+            <td><span class="badge completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>2026-04-07</td>
+            <td>BTC-USD</td>
+            <td>Sell</td>
+            <td>$18,200</td>
+            <td><span class="badge completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>2026-04-07</td>
+            <td>MSFT</td>
+            <td>Buy</td>
+            <td>$31,000</td>
+            <td><span class="badge pending">Pending</span></td>
+          </tr>
+          <tr>
+            <td>2026-04-06</td>
+            <td>ETH-USD</td>
+            <td>Buy</td>
+            <td>$12,750</td>
+            <td><span class="badge completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>2026-04-05</td>
+            <td>TSLA</td>
+            <td>Sell</td>
+            <td>$45,300</td>
+            <td><span class="badge completed">Completed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
